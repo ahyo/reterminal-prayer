@@ -110,6 +110,7 @@ class MainWindow(QMainWindow):
         container = QWidget()
         container.setLayout(layout)
         self.setCentralWidget(container)
+        QTimer.singleShot(0, self.showFullScreen)
 
         self.engine.add_listener(self._handle_engine_event)
         self.engine.start()
