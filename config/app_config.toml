@@ -1,0 +1,32 @@
+# Default configuration for the reTerminal prayer schedule application.
+
+[location]
+city = "Bogor"
+country = "Indonesia"
+latitude = -6.5971
+longitude = 106.8060
+timezone = "Asia/Jakarta"
+
+[calculation]
+# Supported methods: MWL, ISNA, Egypt, Makkah, Karachi, Tehran, Jafari
+method = "MWL"
+# Supported Asr juristic: shafii, hanafi
+asr_juristic = "shafii"
+# High latitude rules: night_middle, angle_based, one_seventh
+high_latitude_rule = "night_middle"
+
+[alarms]
+enabled = true
+audio_file = "assets/adhan.wav"
+volume = 0.8
+duration_minutes = 5
+prayers = ["Fajr", "Dhuhr", "Asr", "Maghrib", "Isha"]
+
+[iot]
+enabled = false
+provider = "mqtt"
+topic = "reterminal/prayer/{event}"
+host = "localhost"
+port = 1883
+username = ""
+password = ""
